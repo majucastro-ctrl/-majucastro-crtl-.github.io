@@ -1,0 +1,14 @@
+/* Estilo básico para o corpo */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Estilo para a imagem */
+.imagem-borda {
+    
+    border: 10px solid #df69ae; /* cor e espessura da borda */
+    border-radius: 10px; /* cantos arredondados */
+    box-shadow: 5px 5px 15px rgba(61, 60, 60, 0.3); /* sombra opcional */
+}
